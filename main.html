@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Your personal daily productivity and habit tracker.">
+
+    <title>Daily Tracker | Your Productivity Dashboard</title>
+    <script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('ct:theme'))||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="main">
+
+    <!-- ===== HEADER & NAVIGATION ===== -->
+
+    <header>
+
+        <nav class="nav" aria-label="Main navigation">
+
+            <a href="main.html" aria-current="page">📅 Today</a>
+            <a href="week.html">📚 Weekly Tasks</a>
+            <a href="job.html">💼 Job Tracker</a>
+
+        </nav>
+
+        <div class="header-content">
+
+            <h1>Daily Tracker</h1>
+
+            <p class="credit">Created by Ganesh Mandlik</p>
+
+        </div>
+
+    </header>
+
+
+    <!-- ===== MAIN DASHBOARD ===== -->
+
+    <main class="grid">
+
+
+        <!-- ===== 1. TODAY'S TASKS ===== -->
+
+        <section class="card tasks" data-label="Plan" aria-labelledby="tasks-title">
+
+            <h2 id="tasks-title">Today's Tasks 🎯</h2>
+
+            <p class="hint">Add what you need to do today, pick a category and priority, then tick tasks off as you finish them.</p>
+
+            <form id="task-form">
+
+                <div class="btn-row">
+
+                    <label for="task-input">New Task</label>
+
+                    <input
+                        type="text"
+                        id="task-input"
+                        name="task"
+                        placeholder="What do you need to do today?"
+                        list="task-ideas"
+                        required
+                    >
+
+                    <datalist id="task-ideas">
+                        <option value="Solve 5 SQL queries">
+                        <option value="Python loops practice">
+                        <option value="Build a Power BI report">
+                        <option value="Apply to 3 jobs">
+                        <option value="Practice English speaking">
+                    </datalist>
+
+                    <button type="submit">+ Add Task</button>
+
+                </div>
+
+
+                <div class="btn-row">
+
+                    <label for="task-date">
+                        Due Date
+                        <input
+                            type="date"
+                            id="task-date"
+                            name="task-date"
+                        >
+                    </label>
+
+                    <label for="task-time">
+                        Due Time
+                        <input
+                            type="time"
+                            id="task-time"
+                            name="task-time"
+                        >
+                    </label>
+
+                </div>
+
+
+                <div>
+
+                    <label for="task-category">Category</label>
+
+                    <select id="task-category" name="category">
+
+                        <option value="coding">Coding</option>
+                        <option value="data-analytics">Data Analytics</option>
+                        <option value="job-applications">Job Applications</option>
+                        <option value="communication">Communication</option>
+                        <option value="personal">Personal</option>
+                        <option value="health">Health</option>
+
+                    </select>
+
+                </div>
+
+
+                <fieldset class="priority-row">
+
+                    <legend>Task Priority</legend>
+
+                    <label>
+                        <input type="radio" name="priority" value="high" required>
+                        🔴 High
+                    </label>
+
+                    <label>
+                        <input type="radio" name="priority" value="medium">
+                        🟡 Medium
+                    </label>
+
+                    <label>
+                        <input type="radio" name="priority" value="low">
+                        🟢 Low
+                    </label>
+
+                </fieldset>
+
+            </form>
+
+
+            <!-- TASK LIST -->
+
+            <h3>My Task List</h3>
+
+            <ul class="task-list" id="task-list">
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="task-completed">
+                        Python Fundamentals
+                    </label>
+                    <span class="tag high">High</span>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="task-completed">
+                        SQL Practice
+                    </label>
+                    <span class="tag medium">Medium</span>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="task-completed">
+                        English Speaking
+                    </label>
+                    <span class="tag low">Low</span>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ===== 2. TOP 3 PRIORITIES ===== -->
+
+        <section class="card priorities" data-label="Focus" aria-labelledby="priorities-title">
+
+            <h2 id="priorities-title">Top 3 Priorities ⭐</h2>
+
+            <p class="hint">The three things that matter most today. Fill them in, then check them off.</p>
+
+            <ol>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="priority-completed">
+                        <input
+                            type="text"
+                            name="priority-one"
+                            placeholder="Most important task"
+                        >
+                    </label>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="priority-completed">
+                        <input
+                            type="text"
+                            name="priority-two"
+                            placeholder="Second important task"
+                        >
+                    </label>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="priority-completed">
+                        <input
+                            type="text"
+                            name="priority-three"
+                            placeholder="Third important task"
+                        >
+                    </label>
+                </li>
+
+            </ol>
+
+        </section>
+
+
+        <!-- ===== 3. NOTES ===== -->
+
+        <section class="card notes" data-label="Notes" aria-labelledby="notes-title">
+
+            <h2 id="notes-title">Quick Notes 📝</h2>
+
+            <p class="hint">Jot down thoughts and reminders. Notes save automatically on this device.</p>
+
+            <label for="task-notes">Write your thoughts and reminders</label>
+
+            <textarea
+                id="task-notes"
+                name="notes"
+                rows="5"
+                placeholder="Write your notes here..."
+            ></textarea>
+
+            <button type="button" id="save-notes">
+                Save Notes
+            </button>
+
+        </section>
+
+
+        <!-- ===== 4. DAILY PROGRESS ===== -->
+
+        <section class="card progress" data-label="Progress" aria-labelledby="progress-title">
+
+            <h2 id="progress-title">Daily Progress 📊</h2>
+
+            <p class="hint">Your finished share of today across tasks, top priorities and habits.</p>
+
+            <p>Today's completion rate</p>
+
+            <progress
+                id="daily-progress"
+                value="0"
+                max="100"
+            ></progress>
+
+            <p class="muted" id="progress-text">0% Completed</p>
+
+        </section>
+
+
+        <!-- ===== 5. DAILY HABITS ===== -->
+
+        <section class="card habits" data-label="Habits" aria-labelledby="habits-title">
+
+            <h2 id="habits-title">Daily Habits 🌱</h2>
+
+            <p class="hint">Tick each habit you complete today. The list resets every morning.</p>
+
+            <ul>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="habit">
+                        Wake up early
+                    </label>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="habit">
+                        Exercise
+                    </label>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="habit">
+                        Read a book
+                    </label>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="habit">
+                        Drink enough water
+                    </label>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="habit">
+                        Avoid social media
+                    </label>
+                </li>
+
+                <li>
+                    <label>
+                        <input type="checkbox" name="habit">
+                        Sleep on time
+                    </label>
+                </li>
+
+            </ul>
+
+        </section>
+
+
+        <!-- ===== 6. SOCIAL MEDIA TRACKER ===== -->
+
+        <section class="card social" data-label="Screen time" aria-labelledby="social-title">
+
+            <h2 id="social-title">📵 Social Media Usage</h2>
+
+            <p>Track how much time you spend on social media.</p>
+
+            <div class="social-grid">
+
+                <label for="instagram">
+                    Instagram (Minutes)
+
+                    <input
+                        type="number"
+                        id="instagram"
+                        name="instagram"
+                        min="0"
+                        placeholder="0"
+                    >
+                </label>
+
+
+                <label for="youtube">
+                    YouTube (Minutes)
+
+                    <input
+                        type="number"
+                        id="youtube"
+                        name="youtube"
+                        min="0"
+                        placeholder="0"
+                    >
+                </label>
+
+
+                <label for="whatsapp">
+                    WhatsApp (Minutes)
+
+                    <input
+                        type="number"
+                        id="whatsapp"
+                        name="whatsapp"
+                        min="0"
+                        placeholder="0"
+                    >
+                </label>
+
+
+                <label for="other">
+                    Other (Minutes)
+
+                    <input
+                        type="number"
+                        id="other"
+                        name="other"
+                        min="0"
+                        placeholder="0"
+                    >
+                </label>
+
+            </div>
+
+            <p class="muted" id="social-text">
+                Total Usage: 0 Minutes / Daily Limit: 60 Minutes
+            </p>
+
+            <meter
+                id="social-usage"
+                value="0"
+                min="0"
+                max="60"
+                low="30"
+                high="45"
+                optimum="0"
+            >
+                0 out of 60 minutes
+            </meter>
+
+        </section>
+
+
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 Daily Tracker. Built for consistency and growth.
+        </p>
+
+        <p>Small steps every day. Big results over time. 🚀</p>
+
+    </footer>
+
+</body>
+
+</html>

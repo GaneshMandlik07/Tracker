@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Track and manage your job applications.">
+
+    <title>CareerTrack | Job Application Tracker</title>
+    <script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('ct:theme'))||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="job">
+
+    <!-- ===== HEADER & NAVIGATION ===== -->
+
+    <header>
+
+        <nav aria-label="Main navigation">
+
+            <a href="main.html">📅 Today</a>
+            <a href="week.html">📚 Weekly Tasks</a>
+            <a href="job.html" aria-current="page">💼 Job Tracker</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ===== MAIN CONTENT ===== -->
+
+    <main>
+
+        <!-- PAGE INTRODUCTION -->
+
+        <section aria-labelledby="page-title">
+
+            <h1 id="page-title">Job Application Tracker 💼</h1>
+
+            <p>
+                Track your applications, monitor your progress
+                and stay focused on your career goals.
+            </p>
+
+        </section>
+
+
+        <!-- ===== DASHBOARD STATISTICS ===== -->
+
+        <section class="stats" data-label="Overview" aria-labelledby="overview-title">
+
+            <h2 id="overview-title">Application Overview</h2>
+
+            <p class="hint">Live counts that update as you change the status of each application.</p>
+
+            <article>
+                <h3>📨 Total Applications</h3>
+                <p>0</p>
+            </article>
+
+            <article>
+                <h3>📞 Interviews</h3>
+                <p>0</p>
+            </article>
+
+            <article>
+                <h3>🎉 Offers</h3>
+                <p>0</p>
+            </article>
+
+            <article>
+                <h3>❌ Rejected</h3>
+                <p>0</p>
+            </article>
+
+        </section>
+
+
+        <!-- ===== ADD NEW APPLICATION ===== -->
+
+        
+<section class="card" data-label="Add and edit" aria-labelledby="tracker-title">
+
+    <h2 id="tracker-title">My Job Applications 💼</h2>
+
+    <p>Track, manage and monitor your job applications.</p>
+
+    <div class="table-container">
+
+        <table>
+
+            <caption>Job application records</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Applied Date</th>
+                    <th scope="col">Company Name</th>
+                    <th scope="col">Job Role</th>
+                    <th scope="col">Platform</th>
+                    <th scope="col">Status</th>
+                    <th scope="col">Notes</th>
+                    <th scope="col">Action</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>
+                        <input type="date" name="applied-date-1"
+                            aria-label="Applied date">
+                    </td>
+
+                    <td>
+                        <input type="text" name="company-1"
+                            placeholder="Company name"
+                            aria-label="Company name">
+                    </td>
+
+                    <td>
+                        <input type="text" name="role-1"
+                            placeholder="Job role"
+                            aria-label="Job role">
+                    </td>
+
+                    <td>
+                        <select name="platform-1" aria-label="Platform">
+                            <option value="">Select</option>
+                            <option value="linkedin">LinkedIn</option>
+                            <option value="naukri">Naukri</option>
+                            <option value="indeed">Indeed</option>
+                            <option value="internshala">Internshala</option>
+                            <option value="workindia">WorkIndia</option>
+                            <option value="company">Company Website</option>
+                            <option value="referral">Referral</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </td>
+
+                    <td>
+                        <select name="status-1" aria-label="Status">
+                            <option value="applied">Applied</option>
+                            <option value="assessment">Assessment</option>
+                            <option value="interview">Interview</option>
+                            <option value="selected">Selected</option>
+                            <option value="rejected">Rejected</option>
+                            <option value="no-response">No Response</option>
+                        </select>
+                    </td>
+
+                    <td>
+                        <input type="text" name="notes-1"
+                            placeholder="Add notes"
+                            aria-label="Notes">
+                    </td>
+
+                    <td>
+                        <button type="button">Delete</button>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="7">
+                        <button type="button">+ Add New Application</button>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+
+        <!-- ===== APPLICATION TABLE ===== -->
+
+        <section class="card" data-label="Log" aria-labelledby="applications-title">
+
+            <h2 id="applications-title">My Applications</h2>
+
+            <p>Manage and review all your job applications.</p>
+
+            <div>
+
+                <table>
+
+                    <caption>List of submitted job applications</caption>
+
+                    <thead>
+
+                        <tr>
+                            <th scope="col">Applied Date</th>
+                            <th scope="col">Company</th>
+                            <th scope="col">Job Role</th>
+                            <th scope="col">Platform</th>
+                            <th scope="col">Status</th>
+                            <th scope="col">Notes</th>
+                            <th scope="col">Action</th>
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td>10-12-2026</td>
+                            <td>Example Technologies</td>
+                            <td>Frontend Developer</td>
+                            <td>LinkedIn</td>
+                            <td>Applied</td>
+                            <td>Application submitted</td>
+                            <td>
+                                <button type="button">View</button>
+                                <button type="button">Delete</button>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>09-12-2026</td>
+                            <td>ABC Solutions</td>
+                            <td>Python Developer</td>
+                            <td>Naukri</td>
+                            <td>Interview</td>
+                            <td>Technical interview pending</td>
+                            <td>
+                                <button type="button">View</button>
+                                <button type="button">Delete</button>
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                    <tfoot>
+                        <tr>
+                            <td colspan="7">
+                                End of application records
+                            </td>
+                        </tr>
+                    </tfoot>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===== CAREER MOTIVATION ===== -->
+
+        <aside data-label="Motivation" aria-label="Career motivation">
+
+            <h2>Keep Moving Forward 🚀</h2>
+
+            <blockquote>
+                Every application is a step closer to your dream job.
+            </blockquote>
+
+        </aside>
+
+    </main>
+
+
+    <!-- ===== FOOTER ===== -->
+
+    <footer>
+
+        <p>
+            &copy; 2026 CareerTrack. Built to track your career journey.
+        </p>
+
+        <a href="main.html">Back to Dashboard</a>
+
+    </footer>
+
+</body>
+
+</html>

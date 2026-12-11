@@ -1,0 +1,527 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weekly Tasks</title>
+    <script>try{document.documentElement.dataset.theme=JSON.parse(localStorage.getItem('ct:theme'))||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}catch(e){}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body data-page="week">
+
+    <header>
+        <nav aria-label="Main navigation">
+            <a href="main.html">📅 Today</a>
+            <a href="week.html" aria-current="page">📚 Weekly Tasks</a>
+            <a href="job.html">💼 Job Tracker</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- WEEKLY SCHEDULE -->
+
+        <section class="card schedule" data-label="Timetable" aria-labelledby="schedule-title">
+
+            <h1 id="schedule-title">Weekly Schedule 📅</h1>
+
+            <p class="hint">Plan each half hour and tick it when done. Today's column and the current time slot are highlighted.</p>
+
+            <div class="week-nav">
+                <button type="button">◀ Previous Week</button>
+                <strong id="week-label">Weekly Timetable</strong>
+                <button type="button">Next Week ▶</button>
+                <button type="button">This Week</button>
+            </div>
+
+            <div class="table-container">
+
+                <table>
+
+                    <caption>Weekly schedule from 6:00 AM to 11:00 PM</caption>
+
+                    <thead>
+                        <tr>
+                            <th scope="col">Time</th>
+                            <th scope="col">Monday</th>
+                            <th scope="col">Tuesday</th>
+                            <th scope="col">Wednesday</th>
+                            <th scope="col">Thursday</th>
+                            <th scope="col">Friday</th>
+                            <th scope="col">Saturday</th>
+                            <th scope="col">Sunday</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">6:00 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 6:00 AM completed"><textarea rows="2" aria-label="Monday 6:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 6:00 AM completed"><textarea rows="2" aria-label="Tuesday 6:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 6:00 AM completed"><textarea rows="2" aria-label="Wednesday 6:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 6:00 AM completed"><textarea rows="2" aria-label="Thursday 6:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 6:00 AM completed"><textarea rows="2" aria-label="Friday 6:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 6:00 AM completed"><textarea rows="2" aria-label="Saturday 6:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 6:00 AM completed"><textarea rows="2" aria-label="Sunday 6:00 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">6:30 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 6:30 AM completed"><textarea rows="2" aria-label="Monday 6:30 AM plan">Wake up, water, fresh</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 6:30 AM completed"><textarea rows="2" aria-label="Tuesday 6:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 6:30 AM completed"><textarea rows="2" aria-label="Wednesday 6:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 6:30 AM completed"><textarea rows="2" aria-label="Thursday 6:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 6:30 AM completed"><textarea rows="2" aria-label="Friday 6:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 6:30 AM completed"><textarea rows="2" aria-label="Saturday 6:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 6:30 AM completed"><textarea rows="2" aria-label="Sunday 6:30 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">7:00 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 7:00 AM completed"><textarea rows="2" aria-label="Monday 7:00 AM plan">Exercise / walking</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 7:00 AM completed"><textarea rows="2" aria-label="Tuesday 7:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 7:00 AM completed"><textarea rows="2" aria-label="Wednesday 7:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 7:00 AM completed"><textarea rows="2" aria-label="Thursday 7:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 7:00 AM completed"><textarea rows="2" aria-label="Friday 7:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 7:00 AM completed"><textarea rows="2" aria-label="Saturday 7:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 7:00 AM completed"><textarea rows="2" aria-label="Sunday 7:00 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">7:30 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 7:30 AM completed"><textarea rows="2" aria-label="Monday 7:30 AM plan">Bath + breakfast</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 7:30 AM completed"><textarea rows="2" aria-label="Tuesday 7:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 7:30 AM completed"><textarea rows="2" aria-label="Wednesday 7:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 7:30 AM completed"><textarea rows="2" aria-label="Thursday 7:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 7:30 AM completed"><textarea rows="2" aria-label="Friday 7:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 7:30 AM completed"><textarea rows="2" aria-label="Saturday 7:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 7:30 AM completed"><textarea rows="2" aria-label="Sunday 7:30 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">8:00 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 8:00 AM completed"><textarea rows="2" aria-label="Monday 8:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 8:00 AM completed"><textarea rows="2" aria-label="Tuesday 8:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 8:00 AM completed"><textarea rows="2" aria-label="Wednesday 8:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 8:00 AM completed"><textarea rows="2" aria-label="Thursday 8:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 8:00 AM completed"><textarea rows="2" aria-label="Friday 8:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 8:00 AM completed"><textarea rows="2" aria-label="Saturday 8:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 8:00 AM completed"><textarea rows="2" aria-label="Sunday 8:00 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">8:30 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 8:30 AM completed"><textarea rows="2" aria-label="Monday 8:30 AM plan">Python fundamentals</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 8:30 AM completed"><textarea rows="2" aria-label="Tuesday 8:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 8:30 AM completed"><textarea rows="2" aria-label="Wednesday 8:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 8:30 AM completed"><textarea rows="2" aria-label="Thursday 8:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 8:30 AM completed"><textarea rows="2" aria-label="Friday 8:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 8:30 AM completed"><textarea rows="2" aria-label="Saturday 8:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 8:30 AM completed"><textarea rows="2" aria-label="Sunday 8:30 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">9:00 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 9:00 AM completed"><textarea rows="2" aria-label="Monday 9:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 9:00 AM completed"><textarea rows="2" aria-label="Tuesday 9:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 9:00 AM completed"><textarea rows="2" aria-label="Wednesday 9:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 9:00 AM completed"><textarea rows="2" aria-label="Thursday 9:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 9:00 AM completed"><textarea rows="2" aria-label="Friday 9:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 9:00 AM completed"><textarea rows="2" aria-label="Saturday 9:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 9:00 AM completed"><textarea rows="2" aria-label="Sunday 9:00 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">9:30 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 9:30 AM completed"><textarea rows="2" aria-label="Monday 9:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 9:30 AM completed"><textarea rows="2" aria-label="Tuesday 9:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 9:30 AM completed"><textarea rows="2" aria-label="Wednesday 9:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 9:30 AM completed"><textarea rows="2" aria-label="Thursday 9:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 9:30 AM completed"><textarea rows="2" aria-label="Friday 9:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 9:30 AM completed"><textarea rows="2" aria-label="Saturday 9:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 9:30 AM completed"><textarea rows="2" aria-label="Sunday 9:30 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">10:00 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 10:00 AM completed"><textarea rows="2" aria-label="Monday 10:00 AM plan">Break</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 10:00 AM completed"><textarea rows="2" aria-label="Tuesday 10:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 10:00 AM completed"><textarea rows="2" aria-label="Wednesday 10:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 10:00 AM completed"><textarea rows="2" aria-label="Thursday 10:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 10:00 AM completed"><textarea rows="2" aria-label="Friday 10:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 10:00 AM completed"><textarea rows="2" aria-label="Saturday 10:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 10:00 AM completed"><textarea rows="2" aria-label="Sunday 10:00 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">10:30 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 10:30 AM completed"><textarea rows="2" aria-label="Monday 10:30 AM plan">SQL practice</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 10:30 AM completed"><textarea rows="2" aria-label="Tuesday 10:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 10:30 AM completed"><textarea rows="2" aria-label="Wednesday 10:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 10:30 AM completed"><textarea rows="2" aria-label="Thursday 10:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 10:30 AM completed"><textarea rows="2" aria-label="Friday 10:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 10:30 AM completed"><textarea rows="2" aria-label="Saturday 10:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 10:30 AM completed"><textarea rows="2" aria-label="Sunday 10:30 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">11:00 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 11:00 AM completed"><textarea rows="2" aria-label="Monday 11:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 11:00 AM completed"><textarea rows="2" aria-label="Tuesday 11:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 11:00 AM completed"><textarea rows="2" aria-label="Wednesday 11:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 11:00 AM completed"><textarea rows="2" aria-label="Thursday 11:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 11:00 AM completed"><textarea rows="2" aria-label="Friday 11:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 11:00 AM completed"><textarea rows="2" aria-label="Saturday 11:00 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 11:00 AM completed"><textarea rows="2" aria-label="Sunday 11:00 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">11:30 AM</th>
+                            <td><input type="checkbox" aria-label="Monday 11:30 AM completed"><textarea rows="2" aria-label="Monday 11:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 11:30 AM completed"><textarea rows="2" aria-label="Tuesday 11:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 11:30 AM completed"><textarea rows="2" aria-label="Wednesday 11:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 11:30 AM completed"><textarea rows="2" aria-label="Thursday 11:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 11:30 AM completed"><textarea rows="2" aria-label="Friday 11:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 11:30 AM completed"><textarea rows="2" aria-label="Saturday 11:30 AM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 11:30 AM completed"><textarea rows="2" aria-label="Sunday 11:30 AM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">12:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 12:00 PM completed"><textarea rows="2" aria-label="Monday 12:00 PM plan">Revision</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 12:00 PM completed"><textarea rows="2" aria-label="Tuesday 12:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 12:00 PM completed"><textarea rows="2" aria-label="Wednesday 12:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 12:00 PM completed"><textarea rows="2" aria-label="Thursday 12:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 12:00 PM completed"><textarea rows="2" aria-label="Friday 12:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 12:00 PM completed"><textarea rows="2" aria-label="Saturday 12:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 12:00 PM completed"><textarea rows="2" aria-label="Sunday 12:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">12:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 12:30 PM completed"><textarea rows="2" aria-label="Monday 12:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 12:30 PM completed"><textarea rows="2" aria-label="Tuesday 12:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 12:30 PM completed"><textarea rows="2" aria-label="Wednesday 12:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 12:30 PM completed"><textarea rows="2" aria-label="Thursday 12:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 12:30 PM completed"><textarea rows="2" aria-label="Friday 12:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 12:30 PM completed"><textarea rows="2" aria-label="Saturday 12:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 12:30 PM completed"><textarea rows="2" aria-label="Sunday 12:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 1:00 PM completed"><textarea rows="2" aria-label="Monday 1:00 PM plan">Lunch + rest</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 1:00 PM completed"><textarea rows="2" aria-label="Tuesday 1:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 1:00 PM completed"><textarea rows="2" aria-label="Wednesday 1:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 1:00 PM completed"><textarea rows="2" aria-label="Thursday 1:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 1:00 PM completed"><textarea rows="2" aria-label="Friday 1:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 1:00 PM completed"><textarea rows="2" aria-label="Saturday 1:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 1:00 PM completed"><textarea rows="2" aria-label="Sunday 1:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 1:30 PM completed"><textarea rows="2" aria-label="Monday 1:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 1:30 PM completed"><textarea rows="2" aria-label="Tuesday 1:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 1:30 PM completed"><textarea rows="2" aria-label="Wednesday 1:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 1:30 PM completed"><textarea rows="2" aria-label="Thursday 1:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 1:30 PM completed"><textarea rows="2" aria-label="Friday 1:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 1:30 PM completed"><textarea rows="2" aria-label="Saturday 1:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 1:30 PM completed"><textarea rows="2" aria-label="Sunday 1:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 2:00 PM completed"><textarea rows="2" aria-label="Monday 2:00 PM plan">Excel / Power BI</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 2:00 PM completed"><textarea rows="2" aria-label="Tuesday 2:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 2:00 PM completed"><textarea rows="2" aria-label="Wednesday 2:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 2:00 PM completed"><textarea rows="2" aria-label="Thursday 2:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 2:00 PM completed"><textarea rows="2" aria-label="Friday 2:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 2:00 PM completed"><textarea rows="2" aria-label="Saturday 2:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 2:00 PM completed"><textarea rows="2" aria-label="Sunday 2:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 2:30 PM completed"><textarea rows="2" aria-label="Monday 2:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 2:30 PM completed"><textarea rows="2" aria-label="Tuesday 2:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 2:30 PM completed"><textarea rows="2" aria-label="Wednesday 2:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 2:30 PM completed"><textarea rows="2" aria-label="Thursday 2:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 2:30 PM completed"><textarea rows="2" aria-label="Friday 2:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 2:30 PM completed"><textarea rows="2" aria-label="Saturday 2:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 2:30 PM completed"><textarea rows="2" aria-label="Sunday 2:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">3:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 3:00 PM completed"><textarea rows="2" aria-label="Monday 3:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 3:00 PM completed"><textarea rows="2" aria-label="Tuesday 3:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 3:00 PM completed"><textarea rows="2" aria-label="Wednesday 3:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 3:00 PM completed"><textarea rows="2" aria-label="Thursday 3:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 3:00 PM completed"><textarea rows="2" aria-label="Friday 3:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 3:00 PM completed"><textarea rows="2" aria-label="Saturday 3:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 3:00 PM completed"><textarea rows="2" aria-label="Sunday 3:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">3:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 3:30 PM completed"><textarea rows="2" aria-label="Monday 3:30 PM plan">Practical exercises</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 3:30 PM completed"><textarea rows="2" aria-label="Tuesday 3:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 3:30 PM completed"><textarea rows="2" aria-label="Wednesday 3:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 3:30 PM completed"><textarea rows="2" aria-label="Thursday 3:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 3:30 PM completed"><textarea rows="2" aria-label="Friday 3:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 3:30 PM completed"><textarea rows="2" aria-label="Saturday 3:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 3:30 PM completed"><textarea rows="2" aria-label="Sunday 3:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">4:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 4:00 PM completed"><textarea rows="2" aria-label="Monday 4:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 4:00 PM completed"><textarea rows="2" aria-label="Tuesday 4:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 4:00 PM completed"><textarea rows="2" aria-label="Wednesday 4:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 4:00 PM completed"><textarea rows="2" aria-label="Thursday 4:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 4:00 PM completed"><textarea rows="2" aria-label="Friday 4:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 4:00 PM completed"><textarea rows="2" aria-label="Saturday 4:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 4:00 PM completed"><textarea rows="2" aria-label="Sunday 4:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">4:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 4:30 PM completed"><textarea rows="2" aria-label="Monday 4:30 PM plan">Break / walk</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 4:30 PM completed"><textarea rows="2" aria-label="Tuesday 4:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 4:30 PM completed"><textarea rows="2" aria-label="Wednesday 4:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 4:30 PM completed"><textarea rows="2" aria-label="Thursday 4:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 4:30 PM completed"><textarea rows="2" aria-label="Friday 4:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 4:30 PM completed"><textarea rows="2" aria-label="Saturday 4:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 4:30 PM completed"><textarea rows="2" aria-label="Sunday 4:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">5:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 5:00 PM completed"><textarea rows="2" aria-label="Monday 5:00 PM plan">Job applications</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 5:00 PM completed"><textarea rows="2" aria-label="Tuesday 5:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 5:00 PM completed"><textarea rows="2" aria-label="Wednesday 5:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 5:00 PM completed"><textarea rows="2" aria-label="Thursday 5:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 5:00 PM completed"><textarea rows="2" aria-label="Friday 5:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 5:00 PM completed"><textarea rows="2" aria-label="Saturday 5:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 5:00 PM completed"><textarea rows="2" aria-label="Sunday 5:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">5:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 5:30 PM completed"><textarea rows="2" aria-label="Monday 5:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 5:30 PM completed"><textarea rows="2" aria-label="Tuesday 5:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 5:30 PM completed"><textarea rows="2" aria-label="Wednesday 5:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 5:30 PM completed"><textarea rows="2" aria-label="Thursday 5:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 5:30 PM completed"><textarea rows="2" aria-label="Friday 5:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 5:30 PM completed"><textarea rows="2" aria-label="Saturday 5:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 5:30 PM completed"><textarea rows="2" aria-label="Sunday 5:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">6:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 6:00 PM completed"><textarea rows="2" aria-label="Monday 6:00 PM plan">English communication</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 6:00 PM completed"><textarea rows="2" aria-label="Tuesday 6:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 6:00 PM completed"><textarea rows="2" aria-label="Wednesday 6:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 6:00 PM completed"><textarea rows="2" aria-label="Thursday 6:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 6:00 PM completed"><textarea rows="2" aria-label="Friday 6:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 6:00 PM completed"><textarea rows="2" aria-label="Saturday 6:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 6:00 PM completed"><textarea rows="2" aria-label="Sunday 6:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">6:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 6:30 PM completed"><textarea rows="2" aria-label="Monday 6:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 6:30 PM completed"><textarea rows="2" aria-label="Tuesday 6:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 6:30 PM completed"><textarea rows="2" aria-label="Wednesday 6:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 6:30 PM completed"><textarea rows="2" aria-label="Thursday 6:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 6:30 PM completed"><textarea rows="2" aria-label="Friday 6:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 6:30 PM completed"><textarea rows="2" aria-label="Saturday 6:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 6:30 PM completed"><textarea rows="2" aria-label="Sunday 6:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">7:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 7:00 PM completed"><textarea rows="2" aria-label="Monday 7:00 PM plan">Personal time</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 7:00 PM completed"><textarea rows="2" aria-label="Tuesday 7:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 7:00 PM completed"><textarea rows="2" aria-label="Wednesday 7:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 7:00 PM completed"><textarea rows="2" aria-label="Thursday 7:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 7:00 PM completed"><textarea rows="2" aria-label="Friday 7:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 7:00 PM completed"><textarea rows="2" aria-label="Saturday 7:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 7:00 PM completed"><textarea rows="2" aria-label="Sunday 7:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">7:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 7:30 PM completed"><textarea rows="2" aria-label="Monday 7:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 7:30 PM completed"><textarea rows="2" aria-label="Tuesday 7:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 7:30 PM completed"><textarea rows="2" aria-label="Wednesday 7:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 7:30 PM completed"><textarea rows="2" aria-label="Thursday 7:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 7:30 PM completed"><textarea rows="2" aria-label="Friday 7:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 7:30 PM completed"><textarea rows="2" aria-label="Saturday 7:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 7:30 PM completed"><textarea rows="2" aria-label="Sunday 7:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">8:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 8:00 PM completed"><textarea rows="2" aria-label="Monday 8:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 8:00 PM completed"><textarea rows="2" aria-label="Tuesday 8:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 8:00 PM completed"><textarea rows="2" aria-label="Wednesday 8:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 8:00 PM completed"><textarea rows="2" aria-label="Thursday 8:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 8:00 PM completed"><textarea rows="2" aria-label="Friday 8:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 8:00 PM completed"><textarea rows="2" aria-label="Saturday 8:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 8:00 PM completed"><textarea rows="2" aria-label="Sunday 8:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">8:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 8:30 PM completed"><textarea rows="2" aria-label="Monday 8:30 PM plan">Revision + tomorrow planning</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 8:30 PM completed"><textarea rows="2" aria-label="Tuesday 8:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 8:30 PM completed"><textarea rows="2" aria-label="Wednesday 8:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 8:30 PM completed"><textarea rows="2" aria-label="Thursday 8:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 8:30 PM completed"><textarea rows="2" aria-label="Friday 8:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 8:30 PM completed"><textarea rows="2" aria-label="Saturday 8:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 8:30 PM completed"><textarea rows="2" aria-label="Sunday 8:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">9:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 9:00 PM completed"><textarea rows="2" aria-label="Monday 9:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 9:00 PM completed"><textarea rows="2" aria-label="Tuesday 9:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 9:00 PM completed"><textarea rows="2" aria-label="Wednesday 9:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 9:00 PM completed"><textarea rows="2" aria-label="Thursday 9:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 9:00 PM completed"><textarea rows="2" aria-label="Friday 9:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 9:00 PM completed"><textarea rows="2" aria-label="Saturday 9:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 9:00 PM completed"><textarea rows="2" aria-label="Sunday 9:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">9:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 9:30 PM completed"><textarea rows="2" aria-label="Monday 9:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 9:30 PM completed"><textarea rows="2" aria-label="Tuesday 9:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 9:30 PM completed"><textarea rows="2" aria-label="Wednesday 9:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 9:30 PM completed"><textarea rows="2" aria-label="Thursday 9:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 9:30 PM completed"><textarea rows="2" aria-label="Friday 9:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 9:30 PM completed"><textarea rows="2" aria-label="Saturday 9:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 9:30 PM completed"><textarea rows="2" aria-label="Sunday 9:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">10:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 10:00 PM completed"><textarea rows="2" aria-label="Monday 10:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 10:00 PM completed"><textarea rows="2" aria-label="Tuesday 10:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 10:00 PM completed"><textarea rows="2" aria-label="Wednesday 10:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 10:00 PM completed"><textarea rows="2" aria-label="Thursday 10:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 10:00 PM completed"><textarea rows="2" aria-label="Friday 10:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 10:00 PM completed"><textarea rows="2" aria-label="Saturday 10:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 10:00 PM completed"><textarea rows="2" aria-label="Sunday 10:00 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">10:30 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 10:30 PM completed"><textarea rows="2" aria-label="Monday 10:30 PM plan">Sleep</textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 10:30 PM completed"><textarea rows="2" aria-label="Tuesday 10:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 10:30 PM completed"><textarea rows="2" aria-label="Wednesday 10:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 10:30 PM completed"><textarea rows="2" aria-label="Thursday 10:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 10:30 PM completed"><textarea rows="2" aria-label="Friday 10:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 10:30 PM completed"><textarea rows="2" aria-label="Saturday 10:30 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 10:30 PM completed"><textarea rows="2" aria-label="Sunday 10:30 PM plan"></textarea></td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">11:00 PM</th>
+                            <td><input type="checkbox" aria-label="Monday 11:00 PM completed"><textarea rows="2" aria-label="Monday 11:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Tuesday 11:00 PM completed"><textarea rows="2" aria-label="Tuesday 11:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Wednesday 11:00 PM completed"><textarea rows="2" aria-label="Wednesday 11:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Thursday 11:00 PM completed"><textarea rows="2" aria-label="Thursday 11:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Friday 11:00 PM completed"><textarea rows="2" aria-label="Friday 11:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Saturday 11:00 PM completed"><textarea rows="2" aria-label="Saturday 11:00 PM plan"></textarea></td>
+                            <td><input type="checkbox" aria-label="Sunday 11:00 PM completed"><textarea rows="2" aria-label="Sunday 11:00 PM plan"></textarea></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- WEEKLY GOALS -->
+
+        <section class="card weekly" data-label="Goals" aria-labelledby="goals-title">
+
+            <h2 id="goals-title">Weekly Goals</h2>
+
+            <p class="hint">Set the outcomes you want this week and tick each one when you hit it.</p>
+
+            <div class="btn-row">
+
+                <label for="weekly-goal">Add a goal</label>
+
+                <input
+                    type="text"
+                    id="weekly-goal"
+                    placeholder="Enter your weekly goal"
+                >
+
+                <button type="button">Add Goal</button>
+
+                <button type="button" id="save-goals" class="btn-outline">
+                    Save
+                </button>
+
+            </div>
+
+            <ol id="weekly-goals-list"></ol>
+
+        </section>
+
+
+        <!-- STUDY HOURS -->
+
+        <section class="card study" data-label="Study hours" aria-labelledby="study-title">
+
+            <h2 id="study-title">Study Hours This Week</h2>
+
+            <p class="hint">Log hours with the + and − buttons (30 minutes per tap) against each weekly target.</p>
+
+            <div>
+                <label for="python-hours">Python</label>
+                <meter id="python-hours" value="0" min="0" max="10"></meter>
+                <span class="muted">0 / 10 hrs</span>
+            </div>
+
+            <div>
+                <label for="sql-hours">SQL</label>
+                <meter id="sql-hours" value="0" min="0" max="10"></meter>
+                <span class="muted">0 / 10 hrs</span>
+            </div>
+
+            <div>
+                <label for="excel-hours">Excel / Power BI</label>
+                <meter id="excel-hours" value="0" min="0" max="10"></meter>
+                <span class="muted">0 / 10 hrs</span>
+            </div>
+
+            <div>
+                <label for="english-hours">English</label>
+                <meter id="english-hours" value="0" min="0" max="5"></meter>
+                <span class="muted">0 / 5 hrs</span>
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>
