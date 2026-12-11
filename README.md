@@ -2,7 +2,7 @@
 
 A three-page productivity app that helps me plan my day, organise my week and track job applications. Built with plain HTML, CSS and JavaScript, with no frameworks or backend.
 
-**Live demo:** https://YOUR-USERNAME.github.io/daily-tracker/main.html
+**Live demo:**  https://ganeshmandlik07.github.io/Tracker/
 
 ## Pages
 
