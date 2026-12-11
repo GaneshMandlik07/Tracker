@@ -39,10 +39,6 @@ HTML5, CSS3 (custom properties, grid, flexbox, `color-mix`), vanilla JavaScript 
 └── script.js    # Shared logic for all pages
 ```
 
-## Screenshots
-
-_Add screenshots of the three pages here._
-
 ## Author
 
 **Ganesh Mandlik**: Computer Science graduate, aspiring frontend/full-stack developer
